@@ -1,21 +1,67 @@
-.venv
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+*/venv/
+*/.venv/
+
+# --- Secrets / Environment ---
 .env
+.env.*
+*.key
+*.pem
+
+# --- Python bytecode / caches ---
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.pyd.*
+*.py[cod]
+.pytest_cache/
+.cache/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+.ipynb_checkpoints/
+
+# --- Build / Packaging ---
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- Databases / Data / Logs ---
 *.sqlite3
+*.db
 *.log
-*.pot
-*.mo
-.DS_Store
-.vscode/
-.idea/
+logs/
 coverage/
 htmlcov/
-.tox/
-.nox/
 .coverage
 .coverage.*
-.cache
-nosetests.xml   
+nosetests.xml
+
+# --- Tools / CI ---
+.tox/
+.nox/
+.pyre/
+.pyright/
+pytestdebug.log
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+.vs/
+*.code-workspace
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Internationalization ---
+*.pot
+*.mo
