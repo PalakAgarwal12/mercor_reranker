@@ -1,0 +1,7 @@
+turbopuffer
+voyageai
+requests
+python-dotenv
+openai
+PyYAML
+numpy
